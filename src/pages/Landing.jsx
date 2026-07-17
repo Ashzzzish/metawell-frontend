@@ -4,7 +4,7 @@ const stats = [
   { num: '77M+', label: 'Diabetics in India',  icon: '🩸' },
   { num: '12',   label: 'Disorders Tracked',   icon: '🔬' },
   { num: '4',    label: 'AI Models',            icon: '🤖' },
-  { num: '85%+', label: 'Accuracy',             icon: '🎯' },
+  { num: '92%+', label: 'Accuracy',             icon: '🎯' },
 ]
 
 const disorders = [
